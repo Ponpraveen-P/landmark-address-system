@@ -1,0 +1,275 @@
+{
+  "dataset_size": 16,
+  "geocoding_evaluated": false,
+  "component_extraction": {
+    "micro_precision": 0.952,
+    "micro_recall": 0.92,
+    "micro_f1": 0.936,
+    "per_field": {
+      "house_no": {
+        "precision": 1.0,
+        "recall": 0.929,
+        "f1": 0.963,
+        "tp": 13,
+        "fp": 0,
+        "fn": 1
+      },
+      "street": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.818,
+        "tp": 9,
+        "fp": 1,
+        "fn": 3
+      },
+      "area": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.933,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0
+      },
+      "city": {
+        "precision": 0.933,
+        "recall": 0.933,
+        "f1": 0.933,
+        "tp": 14,
+        "fp": 1,
+        "fn": 1
+      },
+      "district": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      "state": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.889,
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "pin": {
+        "precision": 0.933,
+        "recall": 1.0,
+        "f1": 0.966,
+        "tp": 14,
+        "fp": 1,
+        "fn": 0
+      }
+    }
+  },
+  "landmark_extraction_accuracy": 1.0,
+  "landmark_osm_matched_count": null,
+  "geocoding_success_rate": null,
+  "mean_distance_error_m": null,
+  "median_distance_error_m": null,
+  "manual_verification_pct": null,
+  "delivery_failure_reduction_estimate": {
+    "status": "not_enough_data",
+    "estimated_preventable_failure_rate_pct": null,
+    "message": "Not enough data \u2014 run live geocoding evaluation against ground-truth coordinates to compute this estimate."
+  },
+  "cases": [
+    {
+      "id": "1",
+      "category": "complete",
+      "raw_address": "No 42, West Masi Street, Madurai, Tamil Nadu 625001",
+      "city_pred": "Madurai",
+      "pin_pred": "625001",
+      "landmarks_extracted": [],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "2",
+      "category": "complete_landmark",
+      "raw_address": "Door No. 14, Anna Salai, T Nagar, Opp Panagal Park, Chennai, Tamil Nadu 600017",
+      "city_pred": "Chennai",
+      "pin_pred": "600017",
+      "landmarks_extracted": [
+        "Panagal Park"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "3",
+      "category": "multi_landmark",
+      "raw_address": "No 7B, Kamarajar Road, Near Periyar Bus Stand, Behind Meenakshi Temple, Madurai 625001",
+      "city_pred": "Madurai",
+      "pin_pred": "625001",
+      "landmarks_extracted": [
+        "Periyar Bus Stand",
+        "Meenakshi Temple"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "4",
+      "category": "misspelled",
+      "raw_address": "D.No 23, Gandhi Rd, nr Sivakashi Busstnd, Virudhunagr, TN 626123",
+      "city_pred": "Virudhunagar",
+      "pin_pred": "626123",
+      "landmarks_extracted": [
+        "Sivakasi Bus Stand"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "5",
+      "category": "wrong_pin",
+      "raw_address": "12/4, 100 Feet Road, Gandhipuram, Near Crosscut Road Bus Stop, Coimbatore, Tamil Nadu 600001",
+      "city_pred": "Coimbatore",
+      "pin_pred": "600001",
+      "landmarks_extracted": [
+        "Crosscut Road Bus Stop"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "6",
+      "category": "ambiguous_landmark",
+      "raw_address": "Plot 8, KK Nagar, Opp Sri Murugan Temple, Madurai 625020",
+      "city_pred": "Madurai",
+      "pin_pred": "625020",
+      "landmarks_extracted": [
+        "Sri Murugan Temple"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "7",
+      "category": "incomplete",
+      "raw_address": "Near Govt Hospital, RS Puram, Coimbatore",
+      "city_pred": "Coimbatore",
+      "pin_pred": null,
+      "landmarks_extracted": [
+        "Govt Hospital"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "8",
+      "category": "missing_city_district",
+      "raw_address": "45, Bazaar Street, Opp SBI Bank, Near Railway Station, 626001",
+      "city_pred": null,
+      "pin_pred": "626001",
+      "landmarks_extracted": [
+        "Bazaar Street",
+        "SBI Bank",
+        "Railway Station"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "9",
+      "category": "transliteration",
+      "raw_address": "No 9, Theru Bypass Salai, nr Mariamman Kovil, Virudhunagar 626001",
+      "city_pred": "Virudhunagar",
+      "pin_pred": "626001",
+      "landmarks_extracted": [
+        "Mariamman Temple"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "10",
+      "category": "complete_landmark",
+      "raw_address": "18, Avinashi Road, Peelamedu, Near PSG Hospital, Coimbatore, Tamil Nadu 641004",
+      "city_pred": "Coimbatore",
+      "pin_pred": "641004",
+      "landmarks_extracted": [
+        "PSG Hospital"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "11",
+      "category": "multi_landmark",
+      "raw_address": "No 5, Big Bazaar Street, Opp Trichy Railway Junction, Near Central Bus Stand, Trichy 620001",
+      "city_pred": "Tiruchirappalli",
+      "pin_pred": "620001",
+      "landmarks_extracted": [
+        "Big Bazaar Street",
+        "Trichy Railway Junction",
+        "Central Bus Stand"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "12",
+      "category": "misspelled",
+      "raw_address": "No 101, Adyr 2nd Main Rd, b/h SBI Bank, Chenai, TN 600020",
+      "city_pred": "Chennai",
+      "pin_pred": "600020",
+      "landmarks_extracted": [
+        "SBI Bank"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "13",
+      "category": "incomplete",
+      "raw_address": "Opp New Bus Stand, Fairlands, Salem 636016",
+      "city_pred": "Salem",
+      "pin_pred": "636016",
+      "landmarks_extracted": [
+        "New Bus Stand"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "14",
+      "category": "complete_landmark",
+      "raw_address": "27, Vannarpettai Main Road, Near Nellaiappar Temple, Tirunelveli, Tamil Nadu 627003",
+      "city_pred": "Tirunelveli",
+      "pin_pred": "627003",
+      "landmarks_extracted": [
+        "Nellaiappar Temple"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "15",
+      "category": "ambiguous_landmark",
+      "raw_address": "No 3, Gandhi Nagar, Near Railway Station, Erode 638001",
+      "city_pred": "Erode",
+      "pin_pred": "638001",
+      "landmarks_extracted": [
+        "Railway Station"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    },
+    {
+      "id": "16",
+      "category": "complete_landmark",
+      "raw_address": "15, South Rampart Road, Near Big Temple, Thanjavur, Tamil Nadu 613001",
+      "city_pred": "Thanjavur",
+      "pin_pred": "613001",
+      "landmarks_extracted": [
+        "Big Temple"
+      ],
+      "distance_error_m": null,
+      "confidence_score": null
+    }
+  ]
+}

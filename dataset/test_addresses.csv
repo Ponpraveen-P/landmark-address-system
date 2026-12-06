@@ -1,0 +1,17 @@
+id,category,raw_address,gt_house_no,gt_street,gt_area,gt_city,gt_district,gt_state,gt_pin,gt_landmarks,gt_lat,gt_lng
+1,complete,"No 42, West Masi Street, Madurai, Tamil Nadu 625001",42,West Masi Street,,Madurai,Madurai,Tamil Nadu,625001,,9.9189,78.1166
+2,complete_landmark,"Door No. 14, Anna Salai, T Nagar, Opp Panagal Park, Chennai, Tamil Nadu 600017",14,Anna Road,T Nagar,Chennai,Chennai,Tamil Nadu,600017,Panagal Park,13.0418,80.2341
+3,multi_landmark,"No 7B, Kamarajar Road, Near Periyar Bus Stand, Behind Meenakshi Temple, Madurai 625001",7B,Kamarajar Road,,Madurai,Madurai,Tamil Nadu,,Periyar Bus Stand|Meenakshi Temple,9.9167,78.1135
+4,misspelled,"D.No 23, Gandhi Rd, nr Sivakashi Busstnd, Virudhunagr, TN 626123",23,Gandhi Road,,Sivakasi,Virudhunagar,Tamil Nadu,626123,Sivakasi Bus Stand,9.4533,77.8024
+5,wrong_pin,"12/4, 100 Feet Road, Gandhipuram, Near Crosscut Road Bus Stop, Coimbatore, Tamil Nadu 600001",12/4,100 Feet Road,Gandhipuram,Coimbatore,Coimbatore,Tamil Nadu,600001,Crosscut Road Bus Stop,11.0183,76.9688
+6,ambiguous_landmark,"Plot 8, KK Nagar, Opp Sri Murugan Temple, Madurai 625020",8,,KK Nagar,Madurai,Madurai,Tamil Nadu,625020,Sri Murugan Temple,9.9324,78.1446
+7,incomplete,"Near Govt Hospital, RS Puram, Coimbatore", , ,RS Puram,Coimbatore,Coimbatore,,,Govt Hospital,11.0086,76.9502
+8,missing_city_district,"45, Bazaar Street, Opp SBI Bank, Near Railway Station, 626001",45,Bazaar Street,,,,,626001,SBI Bank|Railway Station,9.5872,77.9514
+9,transliteration,"No 9, Theru Bypass Salai, nr Mariamman Kovil, Virudhunagar 626001",9,Bypass Road,,Virudhunagar,Virudhunagar,,626001,Mariamman Temple,9.5850,77.9560
+10,complete_landmark,"18, Avinashi Road, Peelamedu, Near PSG Hospital, Coimbatore, Tamil Nadu 641004",18,Avinashi Road,Peelamedu,Coimbatore,Coimbatore,Tamil Nadu,641004,PSG Hospital,11.0247,77.0028
+11,multi_landmark,"No 5, Big Bazaar Street, Opp Trichy Railway Junction, Near Central Bus Stand, Trichy 620001",5,Big Bazaar Street,,Tiruchirappalli,Tiruchirappalli,,620001,Trichy Railway Junction|Central Bus Stand,10.7985,78.6853
+12,misspelled,"No 101, Adyr 2nd Main Rd, b/h SBI Bank, Chenai, TN 600020",101,Adyar 2nd Main Road,,Chennai,Chennai,Tamil Nadu,600020,SBI Bank,13.0012,80.2565
+13,incomplete,"Opp New Bus Stand, Fairlands, Salem 636016",,,Fairlands,Salem,Salem,,636016,New Bus Stand,11.6746,78.1419
+14,complete_landmark,"27, Vannarpettai Main Road, Near Nellaiappar Temple, Tirunelveli, Tamil Nadu 627003",27,Vannarpettai Main Road,,Tirunelveli,Tirunelveli,Tamil Nadu,627003,Nellaiappar Temple,8.7289,77.7081
+15,ambiguous_landmark,"No 3, Gandhi Nagar, Near Railway Station, Erode 638001",3,,Gandhi Nagar,Erode,Erode,,638001,Railway Station,11.3282,77.7267
+16,complete_landmark,"15, South Rampart Road, Near Big Temple, Thanjavur, Tamil Nadu 613001",15,South Rampart Road,,Thanjavur,Thanjavur,Tamil Nadu,613001,Big Temple,10.7828,79.1318

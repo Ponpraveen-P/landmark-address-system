@@ -1,0 +1,51 @@
+export const SAMPLE_ADDRESSES = [
+  {
+    id: 'complete',
+    label: 'Complete Address (Madurai)',
+    tag: 'Complete',
+    address: 'No 42, West Masi Street, Madurai, Tamil Nadu 625001',
+    customerName: 'Arjun Ramanathan',
+  },
+  {
+    id: 'multi_landmark',
+    label: 'Multi-Landmark (Madurai)',
+    tag: 'Multi-Landmark',
+    address: 'No 7B, Kamarajar Road, Near Periyar Bus Stand, Behind Meenakshi Temple, Madurai 625001',
+    customerName: 'Meenakshi Sundaram',
+  },
+  {
+    id: 'misspelled',
+    label: 'Misspelled & Transliterated (Sivakasi)',
+    tag: 'Misspelled',
+    address: 'D.No 23, Gandhi Rd, nr Sivakashi Bustand, Virudhunagr, TN 626123',
+    customerName: 'Senthil Kumar',
+  },
+  {
+    id: 'wrong_pin',
+    label: 'Wrong PIN / City Mismatch (Coimbatore)',
+    tag: 'Wrong PIN',
+    address: '12/4, 100 Feet Road, Gandhipuram, Near Crosscut Road Bus Stop, Coimbatore, Tamil Nadu 600001',
+    customerName: 'Priya Dharshini',
+  },
+  {
+    id: 'ambiguous_landmark',
+    label: 'Ambiguous Landmark (Sri Murugan Temple)',
+    tag: 'Ambiguous',
+    address: 'Plot 8, KK Nagar, Opp Sri Murugan Temple, Madurai 625020',
+    customerName: 'Vigneshwaran K',
+  },
+  {
+    id: 'incomplete',
+    label: 'Incomplete Address (Coimbatore)',
+    tag: 'Incomplete',
+    address: 'Near Govt Hospital, RS Puram, Coimbatore',
+    customerName: 'Lakshmi Narayanan',
+  },
+  {
+    id: 'missing_city',
+    label: 'Missing City & District (Virudhunagar PIN)',
+    tag: 'Missing City',
+    address: '45, Bazaar Street, Opp SBI Bank, Near Railway Station, 626001',
+    customerName: 'Balaji Murugan',
+  },
+];

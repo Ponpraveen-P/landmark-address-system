@@ -1,0 +1,156 @@
+{
+  "dataset_size": 6,
+  "geocoding_evaluated": true,
+  "component_extraction": {
+    "micro_precision": 0.943,
+    "micro_recall": 0.892,
+    "micro_f1": 0.917,
+    "per_field": {
+      "house_no": {
+        "precision": 1.0,
+        "recall": 0.833,
+        "f1": 0.909,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1
+      },
+      "street": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "area": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "city": {
+        "precision": 0.833,
+        "recall": 0.833,
+        "f1": 0.833,
+        "tp": 5,
+        "fp": 1,
+        "fn": 1
+      },
+      "district": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "state": {
+        "precision": 1.0,
+        "recall": 0.667,
+        "f1": 0.8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "pin": {
+        "precision": 0.833,
+        "recall": 1.0,
+        "f1": 0.909,
+        "tp": 5,
+        "fp": 1,
+        "fn": 0
+      }
+    }
+  },
+  "landmark_extraction_accuracy": 1.0,
+  "landmark_osm_matched_count": 0,
+  "geocoding_success_rate": 1.0,
+  "mean_distance_error_m": 1191.5,
+  "median_distance_error_m": 771.5,
+  "manual_verification_pct": 33.3,
+  "delivery_failure_reduction_estimate": {
+    "status": "computed",
+    "estimated_preventable_failure_rate_pct": 100.0,
+    "formula": "(within_1000m_count + flagged_for_verification_count) / total_evaluated_with_gt_coords * 100",
+    "assumptions": [
+      "Assumes deliveries within 1000m of ground truth succeed with local courier navigation.",
+      "Assumes low-confidence addresses (<60) caught for pre-dispatch customer verification avoid failed first attempts.",
+      "Computed strictly on the labelled test dataset; NOT an observed production delivery metric."
+    ]
+  },
+  "cases": [
+    {
+      "id": "1",
+      "category": "complete",
+      "raw_address": "No 42, West Masi Street, Madurai, Tamil Nadu 625001",
+      "city_pred": "Madurai",
+      "pin_pred": "625001",
+      "landmarks_extracted": [],
+      "distance_error_m": 161.58,
+      "confidence_score": 77
+    },
+    {
+      "id": "2",
+      "category": "complete_landmark",
+      "raw_address": "Door No. 14, Anna Salai, T Nagar, Opp Panagal Park, Chennai, Tamil Nadu 600017",
+      "city_pred": "Chennai",
+      "pin_pred": "600017",
+      "landmarks_extracted": [
+        "Panagal Park"
+      ],
+      "distance_error_m": 1451.05,
+      "confidence_score": 68
+    },
+    {
+      "id": "3",
+      "category": "multi_landmark",
+      "raw_address": "No 7B, Kamarajar Road, Near Periyar Bus Stand, Behind Meenakshi Temple, Madurai 625001",
+      "city_pred": "Madurai",
+      "pin_pred": "625001",
+      "landmarks_extracted": [
+        "Periyar Bus Stand",
+        "Meenakshi Temple"
+      ],
+      "distance_error_m": 206.3,
+      "confidence_score": 65
+    },
+    {
+      "id": "4",
+      "category": "misspelled",
+      "raw_address": "D.No 23, Gandhi Rd, nr Sivakashi Busstnd, Virudhunagr, TN 626123",
+      "city_pred": "Virudhunagar",
+      "pin_pred": "626123",
+      "landmarks_extracted": [
+        "Sivakasi Bus Stand"
+      ],
+      "distance_error_m": 702.17,
+      "confidence_score": 62
+    },
+    {
+      "id": "5",
+      "category": "wrong_pin",
+      "raw_address": "12/4, 100 Feet Road, Gandhipuram, Near Crosscut Road Bus Stop, Coimbatore, Tamil Nadu 600001",
+      "city_pred": "Coimbatore",
+      "pin_pred": "600001",
+      "landmarks_extracted": [
+        "Crosscut Road Bus Stop"
+      ],
+      "distance_error_m": 840.75,
+      "confidence_score": 58
+    },
+    {
+      "id": "6",
+      "category": "ambiguous_landmark",
+      "raw_address": "Plot 8, KK Nagar, Opp Sri Murugan Temple, Madurai 625020",
+      "city_pred": "Madurai",
+      "pin_pred": "625020",
+      "landmarks_extracted": [
+        "Sri Murugan Temple"
+      ],
+      "distance_error_m": 3787.2,
+      "confidence_score": 54
+    }
+  ]
+}
