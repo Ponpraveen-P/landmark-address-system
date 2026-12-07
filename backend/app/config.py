@@ -33,7 +33,7 @@ class Settings(BaseSettings):
     nominatim_timeout_sec: float = 10.0
 
     # Overpass API
-    overpass_base_url: str = "https://overpass-api.de/api/interpreter"
+    overpass_base_url: str = "https://maps.vk.com/osm/tools/overpass/api/interpreter"
     overpass_timeout_sec: float = 12.0
 
     # Optional OSRM Routing
@@ -75,3 +75,4 @@ class Settings(BaseSettings):
 @lru_cache
 def get_settings() -> Settings:
     return Settings()
+

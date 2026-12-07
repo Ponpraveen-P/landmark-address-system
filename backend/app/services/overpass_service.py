@@ -63,30 +63,48 @@ async def query_overpass_landmarks(
         return cached, True
 
     ql = _build_overpass_query(landmark_type, center_lat, center_lng, radius_m)
-    endpoints = [
+    endpoints = list(dict.fromkeys([
         settings.overpass_base_url,
+        "https://overpass.private.coffee/api/interpreter",
         "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-    ]
-    resp = None
+    ]))
+    payload = None
+
     for endpoint in endpoints:
         try:
             async with httpx.AsyncClient(timeout=settings.overpass_timeout_sec) as client:
                 candidate_resp = await client.post(
                     endpoint,
                     data={"data": ql},
-                    headers={"User-Agent": settings.nominatim_user_agent},
+                    headers={
+                        "User-Agent": settings.nominatim_user_agent,
+                        "Accept": "application/json",
+                    },
                 )
-            if candidate_resp.status_code == 200:
-                resp = candidate_resp
-                break
-            logger.warning("Overpass %s returned status %s for '%s'", endpoint, candidate_resp.status_code, landmark_name)
+
+            if candidate_resp.status_code != 200:
+                logger.warning("Overpass %s returned status %s for '%s'", endpoint, candidate_resp.status_code, landmark_name)
+                continue
+
+            try:
+                candidate_payload = candidate_resp.json()
+            except ValueError:
+                logger.warning("Overpass %s returned non-JSON response for '%s'", endpoint, landmark_name)
+                continue
+
+            if not isinstance(candidate_payload, dict) or not isinstance(candidate_payload.get("elements"), list):
+                logger.warning("Overpass %s returned invalid JSON structure for '%s'", endpoint, landmark_name)
+                continue
+
+            payload = candidate_payload
+            break
+
         except (httpx.TimeoutException, httpx.HTTPError) as exc:
             logger.warning("Overpass %s failed/timed out for '%s': %s", endpoint, landmark_name, exc)
 
-    if resp is None:
+    if payload is None:
         return [], False
 
-    payload = resp.json()
     elements = payload.get("elements", [])
     scored: List[Dict[str, Any]] = []
 
