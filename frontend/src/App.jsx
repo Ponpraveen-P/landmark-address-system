@@ -14,7 +14,7 @@ import HistoryPage from './pages/HistoryPage';
 export default function App() {
   return (
     <AnalysisProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Layout>
           <Routes>
             <Route path="/" element={<HomePage />} />
